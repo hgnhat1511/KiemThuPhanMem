@@ -14,3 +14,6 @@ Thumbs.db
 # Temporary document rendering files
 .docx-*/
 report-render/
+
+# Microsoft Word temporary lock files
+~$*.docx
