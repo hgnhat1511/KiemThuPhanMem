@@ -17,3 +17,7 @@ report-render/
 
 # Microsoft Word temporary lock files
 ~$*.docx
+
+# Assignment source files kept local, excluded from Git
+/LAB01/SOF304_Lab01_KiemThuDonVi_JUnit.pdf
+/LAB01/HUONG_DAN_LAB01.txt
